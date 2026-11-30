@@ -12,6 +12,9 @@
 
 ## Mục lục tài liệu
 
+- [30. Hồ sơ AI4I27 — bản Word bôi vàng, đối chiếu phản biện và mã tái lập](docs/30_Ho_so_chinh_sua_AI4I27.md)
+- [29. Đối chiếu TRIPOD+AI](docs/29_Doi_chieu_TRIPOD_AI.md)
+
 - [01. Tổng hợp nghiên cứu (5 bài báo)](docs/01_Tong_hop_nghien_cuu.md)
 - [02. Kế hoạch dự án](docs/02_Ke_hoach_du_an.md)
 - [03. Thiết kế hệ thống 3 tầng](docs/03_Thiet_ke_he_thong.md)
@@ -52,7 +55,7 @@ Tầng 3  Tổng hợp rủi ro & hỗ trợ quyết định (6 mô hình ML XGB
 | XGBoost | **0.9356±0.0028** | Đứng đầu benchmark |
 | LightGBM | 0.9349±0.0031 | Model sản xuất |
 | Random Forest | 0.9338±0.0038 | Gần tương đương |
-| FT-Transformer | 0.9257±0.0043 | |
+| MLP 3×96 có chuẩn hóa | 0.9257±0.0043 | Các artifact cũ dùng nhãn `FT-Transformer`. Mã dùng MLP, không có attention. |
 | MLP | 0.8975±0.0123 | |
 | Logistic Regression | 0.8844±0.0078 | Baseline tuyến tính |
 

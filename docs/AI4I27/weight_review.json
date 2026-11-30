@@ -1,0 +1,1 @@
+{"n": 150, "distribution": {"configured": {"THAP": 113, "TRUNG_BINH": 35, "CAO": 2}, "equal": {"THAP": 117, "TRUNG_BINH": 33}}, "transitions": {"CAO → TRUNG_BINH": 2, "TRUNG_BINH → THAP": 4}, "agreement": 144, "mean_abs_delta": 0.005046666666666669}
